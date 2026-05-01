@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="検査技術学科の学生向けに、臨床検査の知識をゲームで反復できる学習ポータルです。"
+    />
+    <title>検査技術学科 学習ゲームポータル</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="検査技術学科 学習ゲームポータル">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>検査技術学科 Games</span>
+      </a>
+      <nav class="nav-links" aria-label="主要ナビゲーション">
+        <a href="#games">ゲーム</a>
+        <a href="#learn">学べること</a>
+        <a href="#future">今後の追加</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="kicker">Clinical Laboratory Technology Learning Hub</p>
+          <h1 id="hero-title">検査技術学科の学びを、ゲームで反復。</h1>
+          <p class="hero-copy">
+            判定力、手順理解、検査データの読み取りを、スマホでもPCでも短い時間でトレーニングできる学習ゲーム集です。
+          </p>
+          <div class="hero-actions" aria-label="主要アクション">
+            <a class="button primary" href="#games">ゲームを選ぶ</a>
+            <a class="button secondary" href="#learn">学習テーマを見る</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="概要">
+        <div class="intro-grid">
+          <div>
+            <p class="section-label">For Reiwa Students</p>
+            <h2>授業の前後に、少しずつ積み上げる。</h2>
+          </div>
+          <p>
+            医療系の専門知識は、ただ眺めるよりも「選ぶ」「迷う」「直す」を繰り返すほうが定着します。
+            このポータルでは、検査技術学科の学習に使えるゲームをまとめ、今後の追加にも対応できるようにしています。
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="games" aria-labelledby="games-title">
+        <div class="section-heading">
+          <p class="section-label">Play List</p>
+          <h2 id="games-title">公開中の学習ゲーム</h2>
+        </div>
+        <div class="games-grid" id="games-grid"></div>
+      </section>
+
+      <section class="section learn-section" id="learn" aria-labelledby="learn-title">
+        <div class="section-heading">
+          <p class="section-label">Learning Flow</p>
+          <h2 id="learn-title">ゲームで伸ばしたい力</h2>
+        </div>
+        <div class="learn-grid">
+          <article>
+            <span class="icon-dot icon-cyan"></span>
+            <h3>瞬時に判断する</h3>
+            <p>検査値や画像、選択肢を見て、根拠を持って判断する練習に。</p>
+          </article>
+          <article>
+            <span class="icon-dot icon-coral"></span>
+            <h3>繰り返して覚える</h3>
+            <p>短いプレイを重ねて、専門用語や判定パターンを自然に反復。</p>
+          </article>
+          <article>
+            <span class="icon-dot icon-lime"></span>
+            <h3>苦手を見つける</h3>
+            <p>迷った問題や間違えやすい領域を、復習のきっかけに。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section future-section" id="future" aria-labelledby="future-title">
+        <div class="future-panel">
+          <div>
+            <p class="section-label">Next Updates</p>
+            <h2 id="future-title">ゲームは今後も追加予定です。</h2>
+            <p>
+              新しい教材が増えたら、一覧にカードを追加して公開できます。分野別、難易度別、授業単元別の整理にも拡張できます。
+            </p>
+          </div>
+          <a class="button primary" href="#games">公開中のゲームへ</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>検査技術学科 学習ゲームポータル</span>
+      <span>Play, review, repeat.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
