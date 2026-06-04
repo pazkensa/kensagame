@@ -1,7 +1,16 @@
 const games = [
   {
     title: "検査判定ゲーム",
-    url: "https://pazkensa.github.io/kensa-hantei-game-260501-01/",
+    links: [
+      {
+        url: "https://pazkensa.github.io/kensa-hantei-game-260501-01/",
+        label: "プレイする",
+      },
+      {
+        url: "https://kensa-hantei-game-260603-01.vercel.app/",
+        label: "プレイする（パスワード必要）",
+      },
+    ],
     genre: "判定トレーニング",
     level: "基礎から反復",
     description:
@@ -10,7 +19,12 @@ const games = [
   },
   {
     title: "検査ぷよぷよゲーム",
-    url: "https://pazkensa.github.io/kensa-puyopuyo-game-260501-01/",
+    links: [
+      {
+        url: "https://pazkensa.github.io/kensa-puyopuyo-game-260501-01/",
+        label: "プレイする",
+      },
+    ],
     genre: "パズル学習",
     level: "スキマ時間向け",
     description:
@@ -33,9 +47,17 @@ gamesGrid.innerHTML = games
           <h3>${game.title}</h3>
           <p>${game.description}</p>
         </div>
-        <a class="button" href="${game.url}" target="_blank" rel="noopener noreferrer">
-          プレイする
-        </a>
+        <div class="game-actions">
+          ${game.links
+            .map(
+              (link) => `
+                <a class="button" href="${link.url}" target="_blank" rel="noopener noreferrer">
+                  ${link.label}
+                </a>
+              `,
+            )
+            .join("")}
+        </div>
       </article>
     `,
   )
